@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Agent OS</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<form id="login" hidden>
+  <h1>Agent OS</h1>
+  <label>Password <input type="password" name="password" autocomplete="current-password" required></label>
+  <button class="primary">Sign in</button>
+  <p class="error" role="alert"></p>
+</form>
+<div id="shell" hidden>
+  <header>
+    <strong>Agent OS</strong>
+    <nav aria-label="Main"></nav>
+    <div class="status"><span id="spend"></span><button id="pause"></button></div>
+  </header>
+  <p id="banner" role="status" hidden></p>
+  <main id="main"></main>
+</div>
+<dialog id="dialog" aria-label="Goal details"></dialog>
+<div id="toast" role="alert" hidden></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
